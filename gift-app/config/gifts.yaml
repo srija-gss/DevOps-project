@@ -1,0 +1,34 @@
+# Gift machine settings. Edit here; no command-line arguments needed.
+
+# Read by both the click handler (Lambda) and the gift wall updater, so the
+# gift list lives only here. To add a gift, add a 128 px PNG to assets/gifts/
+# and an entry below.
+
+# How many recent deliveries the README gift wall shows.
+wall_size: 8
+
+gifts:
+  - id: star
+    name: a shiny star
+    image: assets/gifts/star.png
+    message: You are a star. Thanks for stopping by!
+  - id: cake
+    name: a slice of cake
+    image: assets/gifts/cake.png
+    message: Freshly baked by a GitHub Actions runner.
+  - id: rocket
+    name: a rocket
+    image: assets/gifts/rocket.png
+    message: Ready for launch. May your pipelines always be green.
+  - id: flower
+    name: a flower
+    image: assets/gifts/flower.png
+    message: Grown in a container, deployed just for you.
+  - id: coffee
+    name: a cup of coffee
+    image: assets/gifts/coffee.png
+    message: For your next long debugging session.
+  - id: medal
+    name: a gold medal
+    image: assets/gifts/medal.png
+    message: First place in clicking robots.

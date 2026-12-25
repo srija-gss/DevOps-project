@@ -1,0 +1,28 @@
+{
+  "total": 4,
+  "by_gift": {
+    "star": 4
+  },
+  "recent": [
+    {
+      "visitor": 4,
+      "gift": "star",
+      "time": "2026-12-25 11:22 UTC"
+    },
+    {
+      "visitor": 3,
+      "gift": "star",
+      "time": "2026-12-25 11:22 UTC"
+    },
+    {
+      "visitor": 2,
+      "gift": "star",
+      "time": "2026-12-25 11:21 UTC"
+    },
+    {
+      "visitor": 1,
+      "gift": "star",
+      "time": "2026-12-25 11:15 UTC"
+    }
+  ]
+}
